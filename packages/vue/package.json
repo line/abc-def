@@ -69,7 +69,7 @@
     "typescript": "catalog:",
     "unplugin-vue": "^8.0.1",
     "vue": "catalog:",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.0"
   },
   "peerDependencies": {
     "vue": "catalog:"
