@@ -681,7 +681,7 @@ importers:
         specifier: 'catalog:'
         version: 3.5.47(typescript@6.0.3)
       vue-tsc:
-        specifier: ^3.4.0
+        specifier: ^3.4.1
         version: 3.4.1(typescript@6.0.3)
 
   tooling/eslint:
