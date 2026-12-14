@@ -268,8 +268,8 @@ catalogs:
       specifier: ^3.5.47
       version: 3.5.47
     vue-sonner:
-      specifier: ^2.0.9
-      version: 2.0.9
+      specifier: ^2.1.0
+      version: 2.1.0
 
 importers:
 
@@ -496,7 +496,7 @@ importers:
         version: 3.5.47(typescript@6.0.3)
       vue-sonner:
         specifier: 'catalog:'
-        version: 2.0.9
+        version: 2.1.0
       zod:
         specifier: ^3.25.76
         version: 3.25.76
@@ -648,7 +648,7 @@ importers:
         version: 0.4.0(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
       vue-sonner:
         specifier: 'catalog:'
-        version: 2.0.9
+        version: 2.1.0
     devDependencies:
       '@line/abc-def-eslint-config':
         specifier: workspace:^
@@ -5148,12 +5148,12 @@ packages:
     peerDependencies:
       vue: ^3.2.0
 
-  vue-sonner@2.0.9:
-    resolution: {integrity: sha512-i6BokNlNDL93fpzNxN/LZSn6D6MzlO+i3qXt6iVZne3x1k7R46d5HlFB4P8tYydhgqOrRbIZEsnRd3kG7qGXyw==}
+  vue-sonner@2.1.0:
+    resolution: {integrity: sha512-zGIi3tacP8XUFuhBCyUFjDGTFwn/RG7IYV640Fe6f0W8UrnqlZK8lh0zA1hWOBqyi6iGu7WSvE2xSA0nLRdCAg==}
     peerDependencies:
-      '@nuxt/kit': ^4.0.3
-      '@nuxt/schema': ^4.0.3
-      nuxt: ^4.0.3
+      '@nuxt/kit': ^4.0.3 || ^5.0.0-0
+      '@nuxt/schema': ^4.0.3 || ^5.0.0-0
+      nuxt: ^4.0.3 || ^5.0.0-0
     peerDependenciesMeta:
       '@nuxt/kit':
         optional: true
@@ -9695,7 +9695,7 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  vue-sonner@2.0.9: {}
+  vue-sonner@2.1.0: {}
 
   vue-tsc@3.4.1(typescript@6.0.3):
     dependencies:
