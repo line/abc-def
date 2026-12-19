@@ -184,8 +184,8 @@ settings:
 catalogs:
   default:
     '@daypicker/persian':
-      specifier: ^10.0.1
-      version: 10.0.1
+      specifier: ^10.0.3
+      version: 10.0.3
     '@internationalized/date':
       specifier: ^3.12.4
       version: 3.12.4
@@ -375,7 +375,7 @@ importers:
     dependencies:
       '@daypicker/persian':
         specifier: 'catalog:'
-        version: 10.0.1(@types/react@19.3.4)(react@19.3.1)
+        version: 10.0.3(@types/react@19.3.4)(react@19.3.1)
       '@line/abc-def-react':
         specifier: workspace:*
         version: link:../../packages/react
@@ -1011,8 +1011,11 @@ packages:
   '@date-fns/tz@1.4.1':
     resolution: {integrity: sha512-P5LUNhtbj6YfI3iJjw5EL9eUAG6OitD0W3fWQcpQjDRc/QIsL0tRNuO1PcDvPccWL1fSTXXdE1ds+l95DV/OFA==}
 
-  '@daypicker/persian@10.0.1':
-    resolution: {integrity: sha512-dRgANykUb+QOMaHNlYx1Vz9G4HXT2RC2SLQ6RBdIkGYImBHteFJ72zvISSEQ7EepcYpS4CGXL2D+P9f5ddbAZg==}
+  '@date-fns/tz@1.5.0':
+    resolution: {integrity: sha512-lwYN/vDPeNRULcepoE/LO2Pgx+7/RV+S9ARfbc9lr2DtGkOD7pAiruHvbR1RX3Qyf6ja47EWJDMsNK5vK08DJg==}
+
+  '@daypicker/persian@10.0.3':
+    resolution: {integrity: sha512-Dcq7i3QnF+Q2gVLr28ePI3QXFYGGqd2O/+otPafngiViQ7wKO5skZMq9aycIMaGuZkH4cSPUs2uD2V4cBa9eRQ==}
     peerDependencies:
       '@types/react': '>=16.8.0'
       react: '>=16.8.0'
@@ -1020,8 +1023,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@daypicker/react@10.0.1':
-    resolution: {integrity: sha512-lH4YQz4iMBWP8hsI1bD9Eg0T7t503IkSUR/WDGGkV5mKZvwVv+ukCkJz7yN+uVFBv7vHTK+ww7a5EvlkeFwPYQ==}
+  '@daypicker/react@10.0.3':
+    resolution: {integrity: sha512-utFwEaHXWfmd4YoBNuSNZVfLxhTwngDVj94lAYworGV0y1uXEQ8GIvpAN8c1z5GydpUb0REBLE0bS8AbtbFEgA==}
     engines: {node: '>=18'}
     peerDependencies:
       '@types/react': '>=16.8.0'
@@ -4518,6 +4521,16 @@ packages:
       '@types/react':
         optional: true
 
+  react-day-picker@10.0.3:
+    resolution: {integrity: sha512-FIKiz+fa1xZfxaPV16vTuVwFMjGh+XCNcRNVht7wIyXjHUc+9ITlWAB5AqfuTMbAo0RKsl/9Vp0coWPJjVxBAA==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      '@types/react': '>=16.8.0'
+      react: '>=16.8.0'
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+
   react-dom@19.3.1:
     resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
     peerDependencies:
@@ -5566,19 +5579,20 @@ snapshots:
 
   '@date-fns/tz@1.4.1': {}
 
-  '@daypicker/persian@10.0.1(@types/react@19.3.4)(react@19.3.1)':
+  '@date-fns/tz@1.5.0': {}
+
+  '@daypicker/persian@10.0.3(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@date-fns/tz': 1.4.1
-      '@daypicker/react': 10.0.1(@types/react@19.3.4)(react@19.3.1)
+      '@daypicker/react': 10.0.3(@types/react@19.3.4)(react@19.3.1)
       date-fns-jalali: 4.1.0-0
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@daypicker/react@10.0.1(@types/react@19.3.4)(react@19.3.1)':
+  '@daypicker/react@10.0.3(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       react: 19.3.1
-      react-day-picker: 10.0.1(@types/react@19.3.4)(react@19.3.1)
+      react-day-picker: 10.0.3(@types/react@19.3.4)(react@19.3.1)
     optionalDependencies:
       '@types/react': 19.3.4
 
@@ -8952,6 +8966,14 @@ snapshots:
   react-day-picker@10.0.1(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       '@date-fns/tz': 1.4.1
+      date-fns: 4.1.0
+      react: 19.3.1
+    optionalDependencies:
+      '@types/react': 19.3.4
+
+  react-day-picker@10.0.3(@types/react@19.3.4)(react@19.3.1):
+    dependencies:
+      '@date-fns/tz': 1.5.0
       date-fns: 4.1.0
       react: 19.3.1
     optionalDependencies:
