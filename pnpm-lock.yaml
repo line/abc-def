@@ -223,7 +223,7 @@ catalogs:
       specifier: ^1.91.0
       version: 1.91.0
     next:
-      specifier: ^16.5.2
+      specifier: ^16.5.3
       version: 16.5.3
     next-themes:
       specifier: ^0.4.6
