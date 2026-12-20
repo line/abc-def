@@ -285,7 +285,7 @@ importers:
         specifier: 'catalog:'
         version: 3.10.3
       turbo:
-        specifier: ^2.11.16
+        specifier: ^2.11.17
         version: 2.11.17
       typescript:
         specifier: 'catalog:'
@@ -730,7 +730,7 @@ importers:
         specifier: 'catalog:'
         version: 10.17.0(jiti@2.7.0)
       eslint-plugin-turbo:
-        specifier: ^2.11.16
+        specifier: ^2.11.17
         version: 2.11.17(eslint@10.17.0(jiti@2.7.0))(turbo@2.11.17)
       prettier:
         specifier: 'catalog:'
