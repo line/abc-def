@@ -696,7 +696,7 @@ importers:
         specifier: workspace:*
         version: link:../eslint-plugin-header
       '@next/eslint-plugin-next':
-        specifier: ^16.5.2
+        specifier: ^16.5.3
         version: 16.5.3(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-import:
         specifier: ^2.32.0
