@@ -617,7 +617,7 @@ importers:
         specifier: 'catalog:'
         version: 1.94.0(vue@3.5.48(typescript@6.0.3))
       '@tanstack/vue-table':
-        specifier: ^9.3.4
+        specifier: ^9.3.5
         version: 9.3.7(vue@3.5.48(typescript@6.0.3))
       '@vueuse/core':
         specifier: ^15.1.0

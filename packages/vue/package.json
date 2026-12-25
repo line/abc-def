@@ -46,7 +46,7 @@
   "dependencies": {
     "@internationalized/date": "catalog:",
     "@lucide/vue": "catalog:",
-    "@tanstack/vue-table": "^9.3.4",
+    "@tanstack/vue-table": "^9.3.5",
     "@vueuse/core": "^15.1.0",
     "class-variance-authority": "catalog:",
     "clsx": "catalog:",
